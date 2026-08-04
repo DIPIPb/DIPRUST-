@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MYRUST — игровые сервера Rust</title>
+<meta name="description" content="MYRUST — уникальный игровой проект на базе 240 девблога с хорошей оптимизацией для слабого железа.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar"></div>
+
+  <header>
+    <a href="#top" class="logo">MR</a>
+    <nav>
+      <a href="#play" class="active">Начать играть</a>
+      <a href="#wiki">Wiki</a>
+      <a href="#about">О проекте</a>
+      <a href="#social">Соц. сети</a>
+    </nav>
+    <a href="#shop" class="shop-btn">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 22C8.55 22 9 21.55 9 21C9 20.45 8.55 20 8 20C7.45 20 7 20.45 7 21C7 21.55 7.45 22 8 22Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M19 22C19.55 22 20 21.55 20 21C20 20.45 19.55 20 19 20C18.45 20 18 20.45 18 21C18 21.55 18.45 22 19 22Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2 2H4L6.7 14.47C6.8 14.92 7.06 15.33 7.43 15.62C7.79 15.91 8.24 16.06 8.7 16.05H18.49C18.95 16.05 19.39 15.89 19.74 15.61C20.1 15.32 20.34 14.92 20.44 14.48L22.09 7.05H5.12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Магазин
+    </a>
+    <button class="nav-toggle" aria-label="Меню" id="navToggle">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 6H21M3 12H21M3 18H21" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content" id="play">
+        <span class="eyebrow">Rust · Приватный сервер</span>
+        <h1>Игровые сервера<br><span>MYRUST</span></h1>
+        <p>
+          <b class="hl" style="color:var(--accent-2)">MYRUST</b> представляет собой уникальный проект,
+          созданный на базе 240&nbsp;девблога. Данная версия обладает хорошей оптимизацией,
+          что даёт неплохой буст игрокам со слабыми комплектующими.
+        </p>
+
+        <div class="stat-row">
+          <div class="online-pill">
+            <span class="online-dot"></span>
+            Общий онлайн: <b id="onlineCount">246</b>
+          </div>
+          <a href="#wiki" class="cta">Начать играть ▶</a>
+        </div>
+      </div>
+
+      <div class="hero-figure">
+        <div class="glow"></div>
+        <img src="assets/hero-character.png" alt="Персонаж MYRUST" width="787" height="1004">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="wiki">
+    <div class="dots-bg"></div>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Инструкция</span>
+        <h2>Как начать играть</h2>
+        <p>Четыре простых шага отделяют вас от первого костра на сервере.</p>
+      </div>
+
+      <div class="steps">
+
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>Скачать игру</h3>
+            <div class="step-card">
+              <p>Для начала вам нужно скачать игру. Доступны различные варианты, из которых вы можете выбрать наиболее удобный для себя.</p>
+              <a href="#" class="step-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3V16M12 16L7 11M12 16L17 11M4 21H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Скачать игру
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>Запустить Steam</h3>
+            <div class="step-card">
+              <p>Чтобы обеспечить нормальную работу лаунчера и античита, необходимо запустить Steam и авторизоваться в нём.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>Запустить лаунчер</h3>
+            <div class="step-card">
+              <p>Выберите место установки и дождитесь загрузки — лаунчер сам скачает все необходимые файлы игры.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>Играть</h3>
+            <div class="step-card">
+              <p>Нажмите «Играть», выберите сервер MYRUST в списке избранного и начинайте свою историю выживания.</p>
+              <a href="#play" class="step-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 4L20 12L6 20V4Z" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+                Играть
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="eyebrow">О проекте</span>
+          <h2 style="font-family:var(--font-head);font-size:36px;font-weight:400;text-transform:uppercase;margin:14px 0 20px;">Что такое MYRUST</h2>
+          <p><span class="hl">MYRUST</span> — это отдельный игровой мир с собственными правилами и механиками, созданный на базе 240&nbsp;девблога Rust.</p>
+          <p>Мы уделяем особое внимание оптимизации: сервер отдаёт хороший прирост производительности даже игрокам со слабыми комплектующими, а честная экономика и продуманный баланс держат интерес надолго.</p>
+          <p>Проект развивается: команда разработки регулярно выпускает обновления, следит за балансом и слушает сообщество.</p>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-box"><div class="num">240</div><div class="lbl">Девблог версии</div></div>
+          <div class="stat-box"><div class="num">24/7</div><div class="lbl">Онлайн сервера</div></div>
+          <div class="stat-box"><div class="num">x3</div><div class="lbl">Кратность фарма</div></div>
+          <div class="stat-box"><div class="num">7 дней</div><div class="lbl">Цикл вайпа</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section social" id="social">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Сообщество</span>
+        <h2>Социальные сети</h2>
+        <p>Будь на связи с командой и другими игроками проекта.</p>
+      </div>
+
+      <div class="social-grid">
+
+        <a href="#" class="social-card">
+          <div class="kicker">Наш канал в</div>
+          <div class="brand">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09-.01-.02-.04-.03-.07-.03-1.5.26-2.93.71-4.27 1.33-.01 0-.02.01-.03.02-2.72 4.07-3.47 8.03-3.1 11.95 0 .02.01.04.03.05a17.02 17.02 0 0 0 5.1 2.58c.03.01.06 0 .07-.02.4-.55.75-1.12 1.05-1.73.02-.04 0-.08-.04-.09-.56-.21-1.1-.47-1.62-.77-.04-.02-.04-.08-.01-.11.11-.08.22-.17.32-.25.02-.02.05-.02.07-.01 3.4 1.55 7.08 1.55 10.44 0 .02-.01.05-.01.07.01.11.09.22.17.33.26.04.03.04.09-.01.11-.52.3-1.06.56-1.62.77-.04.01-.05.06-.04.09.31.61.66 1.18 1.05 1.73.03.02.06.03.09.02 1.9-.58 3.68-1.44 5.1-2.58.02-.01.03-.03.03-.05.44-4.53-.73-8.46-3.1-11.95-.01-.01-.02-.02-.04-.02ZM8.68 14.81c-1.03 0-1.87-.94-1.87-2.1s.83-2.1 1.87-2.1c1.05 0 1.89.95 1.87 2.1 0 1.16-.83 2.1-1.87 2.1Zm6.65 0c-1.03 0-1.87-.94-1.87-2.1s.83-2.1 1.87-2.1c1.05 0 1.89.95 1.87 2.1 0 1.16-.82 2.1-1.87 2.1Z"/></svg>
+            Discord
+          </div>
+          <div class="desc">Дискорд-канал для общения игроков и новостей проекта.</div>
+        </a>
+
+        <a href="#" class="social-card">
+          <div class="kicker">Наша группа</div>
+          <div class="brand">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M22.3 6.6c.15-.5 0-.86-.72-.86h-2.4c-.6 0-.88.32-1.03.67 0 0-1.2 2.94-2.9 4.85-.55.55-.8.72-1.1.72-.15 0-.37-.17-.37-.67V6.6c0-.6-.17-.86-.67-.86H9.6c-.38 0-.6.28-.6.53 0 .57.85.7.94 2.3v3.47c0 .76-.14.9-.44.9-.8 0-2.76-2.95-3.92-6.33-.23-.65-.45-.9-1.05-.9H2.13c-.68 0-.82.32-.82.67 0 .62.8 3.73 3.73 7.83C6.99 17 9.9 18.6 12.55 18.6c1.6 0 1.8-.36 1.8-.98v-2.26c0-.72.15-.86.65-.86.37 0 1 .18 2.48 1.6 1.68 1.68 1.96 2.5 2.9 2.5h2.4c.68 0 1.02-.34.83-1-.44-1.38-3.4-4.16-3.53-4.35-.37-.47-.26-.68 0-1.1.01-.02 2.9-4.08 3.2-5.48Z"/></svg>
+            ВКонтакте
+          </div>
+          <div class="desc">Узнавай об обновлениях и вайпах одним из первых.</div>
+        </a>
+
+        <a href="#" class="social-card">
+          <div class="kicker">Наша группа</div>
+          <div class="brand">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M21.05 3.16 2.87 10.2c-1.24.5-1.24 1.19-.23 1.5l4.66 1.46 1.8 5.5c.22.6.34.84.7.84.28 0 .4-.13.55-.28l1.98-1.9 4.1 3c.76.42 1.3.2 1.49-.7l2.7-12.7c.28-1.1-.42-1.6-1.52-1.16ZM8.4 14.55l9.1-8.2c.4-.35-.09-.53-.6-.2l-11.25 7.1-1.7-.53 13.14-5.06-1.65 12.02-3.7-2.72-2.16 1.7-.98-3.9Z"/></svg>
+            Telegram
+          </div>
+          <div class="desc">Узнавай об обновлениях и вайпах одним из первых.</div>
+        </a>
+
+        <a href="#" class="social-card">
+          <div class="kicker">Информация</div>
+          <div class="brand">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+            Wiki
+          </div>
+          <div class="desc">В данный момент активно ведётся разработка.</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-row">
+      <div class="footer-brand">
+        <span class="logo">MR</span>
+        <span>© 2026 MYRUST. Проект не связан с Facepunch Studios.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#play">Начать играть</a>
+        <a href="#wiki">Wiki</a>
+        <a href="#about">О проекте</a>
+        <a href="#social">Соц. сети</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
