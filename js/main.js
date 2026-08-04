@@ -53,3 +53,35 @@ function onScroll() {
   });
 }
 window.addEventListener('scroll', onScroll, { passive: true });
+
+// Download modal
+const downloadModal = document.getElementById('downloadModal');
+const downloadTriggers = document.querySelectorAll('.js-download-trigger');
+const modalClose = document.getElementById('modalClose');
+
+function openDownloadModal(e) {
+  if (e) e.preventDefault();
+  if (!downloadModal) return;
+  downloadModal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeDownloadModal() {
+  if (!downloadModal) return;
+  downloadModal.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+downloadTriggers.forEach(btn => btn.addEventListener('click', openDownloadModal));
+
+if (modalClose) modalClose.addEventListener('click', closeDownloadModal);
+
+if (downloadModal) {
+  downloadModal.addEventListener('click', (e) => {
+    if (e.target === downloadModal) closeDownloadModal();
+  });
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeDownloadModal();
+});
